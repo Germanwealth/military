@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Military Vacation Request Portal Demo</title>
+  <meta name="description" content="Front-end demo prototype for a military vacation and leave request portal.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="top-disclaimer">
+    This website is a front-end demo prototype and not an official military platform.
+  </div>
+
+  <header class="site-header" id="top">
+    <nav class="navbar container" aria-label="Primary navigation">
+      <a href="#top" class="brand">
+        <span class="brand-mark">
+          <img src="logo.svg" alt="Military Vacation Portal demo logo">
+        </span>
+        <span class="brand-copy">
+          <strong>Military Vacation Portal</strong>
+          <small>Demo / Prototype</small>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span class="sr-only">Toggle navigation</span>
+      </button>
+
+      <div class="nav-menu" id="nav-menu">
+        <a href="#about">How It Works</a>
+        <a href="#search">Personnel Search</a>
+        <a href="#application">Application</a>
+        <a href="#tracking">Track Status</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <span class="eyebrow">Defense Service Leave Access</span>
+          <span class="notice-badge">Demo Front-End Prototype</span>
+          <h1>Military Vacation Request Portal</h1>
+          <p>
+            Authorized applicants can submit a vacation or leave request on behalf of
+            personnel currently on assignment, verify personnel identity, review a fee
+            summary, and track a demo application through a premium front-end workflow.
+          </p>
+          <div class="hero-actions">
+            <a href="#application" class="btn btn-primary">Apply for Vacation</a>
+            <a href="#tracking" class="btn btn-secondary">Track Application</a>
+          </div>
+          <div class="hero-metrics">
+            <article class="metric-card">
+              <strong>06</strong>
+              <span>Demo personnel records</span>
+            </article>
+            <article class="metric-card">
+              <strong>03</strong>
+              <span>Form workflow stages</span>
+            </article>
+            <article class="metric-card">
+              <strong>04</strong>
+              <span>Tracking status outcomes</span>
+            </article>
+          </div>
+          <div class="hero-disclaimer-card">
+            <strong>Important Notice</strong>
+            <p>
+              This interface demonstrates user experience, layout, and interactions only.
+              No request is submitted to a live military system.
+            </p>
+          </div>
+        </div>
+
+        <aside class="hero-panel reveal">
+          <div class="hero-panel-card">
+            <div class="panel-head">
+              <span class="status-dot"></span>
+              <span>Secure Demo Overview</span>
+            </div>
+            <div class="hero-panel-image">
+              <img
+                src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Armored%20Convoy.jpg"
+                alt="Public-domain military convoy training image"
+              >
+            </div>
+            <div class="overview-list">
+              <article>
+                <strong>Personnel Verification</strong>
+                <p>Search mock records and confirm service details before starting an application.</p>
+              </article>
+              <article>
+                <strong>Guided Request Form</strong>
+                <p>Multi-step prototype form with validation, document upload UI, and generated references.</p>
+              </article>
+              <article>
+                <strong>Payment Simulation</strong>
+                <p>Visual payment summary in Nigerian Naira with front-end-only confirmation flow.</p>
+              </article>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section section-tight">
+      <div class="container">
+        <div class="alert-banner reveal">
+          <p>
+            Prototype disclaimer: all personnel records, application references, and payment outcomes
+            shown below are mock data for demonstration purposes only.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">How It Works</span>
+          <h2>Structured, guided application flow for a serious client presentation</h2>
+          <p>
+            The portal experience is designed to feel secure, deliberate, and easy to follow while
+            remaining clearly labeled as a demo prototype.
+          </p>
+        </div>
+
+        <div class="media-showcase">
+          <article class="media-card reveal">
+            <img
+              src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Convoy%20Live%20Fire%20%285185791%29.jpg"
+              alt="Public-domain military field training convoy"
+            >
+            <div class="media-card-copy">
+              <span class="badge-subtle">Licensed Demo Visual</span>
+              <h3>Operational convoy training visual</h3>
+              <p>
+                Public-domain military field image used to reinforce the defense presentation style of this prototype.
+              </p>
+            </div>
+          </article>
+          <article class="media-card reveal">
+            <img
+              src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Military%20trucks%20laden%20with%20ammunition%20convoy.jpg"
+              alt="Public-domain military transport convoy"
+            >
+            <div class="media-card-copy">
+              <span class="badge-subtle">Presentation Asset</span>
+              <h3>Logistics and deployment theme</h3>
+              <p>
+                Non-identity-based military imagery keeps the demo realistic without implying any real applicant record.
+              </p>
+            </div>
+          </article>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-card reveal">
+            <div class="step-icon">01</div>
+            <h3>Search Personnel</h3>
+            <p>Enter a personnel name to review matching service records from the mock directory.</p>
+          </article>
+          <article class="step-card reveal">
+            <div class="step-icon">02</div>
+            <h3>Confirm Identity</h3>
+            <p>Open the confirmation panel and validate rank, service ID, unit, and assignment status.</p>
+          </article>
+          <article class="step-card reveal">
+            <div class="step-icon">03</div>
+            <h3>Fill Applicant Details</h3>
+            <p>Complete a multi-step request form with contact information and supporting notes.</p>
+          </article>
+          <article class="step-card reveal">
+            <div class="step-icon">04</div>
+            <h3>Select Leave Terms</h3>
+            <p>Choose duration, preferred date, and the reason for the leave or vacation request.</p>
+          </article>
+          <article class="step-card reveal">
+            <div class="step-icon">05</div>
+            <h3>Proceed to Payment</h3>
+            <p>Review a simulated payment breakdown and continue through a polished success state.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="search">
+      <div class="container search-shell reveal">
+        <div class="search-aside">
+          <div class="section-heading left">
+            <span class="eyebrow">Personnel Search</span>
+            <h2>Verify personnel before starting a request</h2>
+            <p>
+              Search the mock directory by full name. Results are generated from local JavaScript data
+              and do not query any real service database.
+            </p>
+          </div>
+          <div class="intel-card">
+            <span class="badge-subtle">Directory Snapshot</span>
+            <div class="intel-list">
+              <article>
+                <strong>Active Units</strong>
+                <p>Mechanized, armored, signals, logistics, medical, and headquarters liaison records.</p>
+              </article>
+              <article>
+                <strong>Verification Pattern</strong>
+                <p>Search, confirm identity, then proceed to applicant form and simulated payment.</p>
+              </article>
+              <article>
+                <strong>Demo Reference</strong>
+                <p>Records are fictional and exist only for a presentation-quality front-end flow.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+
+        <div class="search-panel">
+          <div class="search-bar" role="search">
+            <label class="sr-only" for="personnelSearch">Search personnel name</label>
+            <input id="personnelSearch" type="text" placeholder="Search by personnel name">
+            <button class="btn btn-primary" id="searchBtn" type="button">Search</button>
+          </div>
+          <p class="search-hint">Example: Michael, Adebayo, Hassan, Chukwu</p>
+          <div class="loading-state" id="searchLoading" aria-live="polite" hidden>
+            Searching mock personnel records...
+          </div>
+          <div class="results-grid" id="searchResults" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="application">
+      <div class="container application-layout">
+        <div class="section-heading left reveal">
+          <span class="eyebrow">Vacation Application</span>
+          <h2>Multi-step form experience with realistic validation</h2>
+          <p>
+            The form below is fully front-end only. It simulates document upload, progression,
+            reference generation, and success states without sending data anywhere.
+          </p>
+        </div>
+
+        <div class="application-grid">
+          <aside class="application-sidebar reveal">
+            <div class="selected-personnel-card" id="selectedPersonnelCard">
+              <span class="badge-subtle">Selected Personnel</span>
+              <h3>No personnel selected yet</h3>
+              <p>Use the personnel search section to confirm a service member before continuing.</p>
+            </div>
+
+            <div class="summary-card">
+              <span class="badge-subtle">Demo Guidance</span>
+              <ul class="plain-list">
+                <li>All fields are simulated on the client side only.</li>
+                <li>Supporting documents are not uploaded to any server.</li>
+                <li>Payment and tracking outcomes are dummy demonstration flows.</li>
+              </ul>
+            </div>
+          </aside>
+
+          <div class="form-shell reveal">
+            <div class="progress-header">
+              <div class="progress-meta">
+                <span>Application Progress</span>
+                <strong id="progressLabel">Step 1 of 3</strong>
+              </div>
+              <div class="progress-track" aria-hidden="true">
+                <span class="progress-fill" id="progressFill"></span>
+              </div>
+            </div>
+
+            <form id="applicationForm" novalidate>
+              <section class="form-step active" data-step="1">
+                <h3>Applicant Information</h3>
+                <div class="form-grid">
+                  <div class="field">
+                    <label for="applicantName">Applicant full name</label>
+                    <input id="applicantName" name="applicantName" type="text" required>
+                    <small class="error-text"></small>
+                  </div>
+                  <div class="field">
+                    <label for="relationship">Relationship to personnel</label>
+                    <input id="relationship" name="relationship" type="text" required>
+                    <small class="error-text"></small>
+                  </div>
+                  <div class="field">
+                    <label for="email">Email address</label>
+                    <input id="email" name="email" type="email" required>
+                    <small class="error-text"></small>
+                  </div>
+                  <div class="field">
+                    <label for="phone">Phone number</label>
+                    <input id="phone" name="phone" type="tel" required>
+                    <small class="error-text"></small>
+                  </div>
+                  <div class="field field-full">
+                    <label for="address">Residential address</label>
+                    <input id="address" name="address" type="text" required>
+                    <small class="error-text"></small>
+                  </div>
+                </div>
+              </section>
+
+              <section class="form-step" data-step="2">
+                <h3>Leave Request Details</h3>
+                <div class="form-grid">
+                  <div class="field field-full">
+                    <label for="reason">Reason for vacation request</label>
+                    <textarea id="reason" name="reason" rows="4" required></textarea>
+                    <small class="error-text"></small>
+                  </div>
+                  <div class="field">
+                    <label for="duration">Requested duration</label>
+                    <select id="duration" name="duration" required>
+                      <option value="">Select duration</option>
+                      <option>7 Days</option>
+                      <option>14 Days</option>
+                      <option>21 Days</option>
+                      <option>30 Days</option>
+                    </select>
+                    <small class="error-text"></small>
+                  </div>
+                  <div class="field">
+                    <label for="startDate">Preferred start date</label>
+                    <input id="startDate" name="startDate" type="date" required>
+                    <small class="error-text"></small>
+                  </div>
+                  <div class="field field-full">
+                    <label for="note">Additional note</label>
+                    <textarea id="note" name="note" rows="3"></textarea>
+                    <small class="error-text"></small>
+                  </div>
+                  <div class="field field-full">
+                    <label for="supportingDoc">Supporting documents</label>
+                    <div class="upload-box">
+                      <input id="supportingDoc" name="supportingDoc" type="file" accept=".pdf,.jpg,.jpeg,.png">
+                      <div>
+                        <strong>Attach supporting document</strong>
+                        <p>Front-end placeholder only. No file is sent or stored.</p>
+                      </div>
+                    </div>
+                    <small id="fileName">No file selected</small>
+                  </div>
+                </div>
+              </section>
+
+              <section class="form-step" data-step="3">
+                <h3>Review and Continue</h3>
+                <div class="review-panel">
+                  <div>
+                    <span class="badge-subtle">Prototype Review</span>
+                    <p>
+                      Submitting this form will generate a dummy application reference and open a success modal.
+                      Backend/API integration can be connected here later.
+                    </p>
+                  </div>
+                  <div class="review-actions">
+                    <span class="review-note">No real submission occurs in this demo.</span>
+                  </div>
+                </div>
+              </section>
+
+              <div class="form-actions">
+                <button type="button" class="btn btn-secondary" id="prevStep">Previous</button>
+                <button type="button" class="btn btn-primary" id="nextStep">Next Step</button>
+                <button type="submit" class="btn btn-primary" id="submitApplication" hidden>Submit Demo Application</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="payment">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">Payment Simulation</span>
+          <h2>Premium summary card with front-end-only payment options</h2>
+          <p>
+            The payment interface below presents a realistic review stage while remaining explicitly marked as a simulation.
+          </p>
+        </div>
+
+        <div class="payment-layout">
+          <div class="payment-card reveal">
+            <span class="badge-subtle">Payment Summary</span>
+            <div class="price-row">
+              <span>Application fee</span>
+              <strong>NGN 45,000</strong>
+            </div>
+            <div class="price-row">
+              <span>Service charge</span>
+              <strong>NGN 7,500</strong>
+            </div>
+            <div class="price-row total">
+              <span>Total</span>
+              <strong>NGN 52,500</strong>
+            </div>
+            <p class="payment-note">
+              Demo only: fee values are placeholders and do not represent any official government charge.
+            </p>
+          </div>
+
+          <div class="payment-card reveal">
+            <span class="badge-subtle">Select Payment Method</span>
+            <div class="payment-options" id="paymentOptions">
+              <button type="button" class="payment-option active" data-method="Card">Card</button>
+              <button type="button" class="payment-option" data-method="Bank Transfer">Bank Transfer</button>
+              <button type="button" class="payment-option" data-method="Online Payment">Online Payment</button>
+            </div>
+            <div class="simulated-box" id="paymentStatusBox">
+              <strong>Simulation Ready</strong>
+              <p>The selected payment route will trigger a visual success state only.</p>
+            </div>
+            <button type="button" class="btn btn-primary btn-block" id="paymentBtn">Proceed to Payment</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="tracking">
+      <div class="container tracking-shell reveal">
+        <div class="tracking-aside">
+          <div class="section-heading left">
+            <span class="eyebrow">Track Application</span>
+            <h2>Check a demo application reference</h2>
+            <p>
+              Enter a sample reference such as <strong>MVP-2026-1048</strong> to see how mock tracking updates are returned.
+            </p>
+          </div>
+          <div class="intel-card">
+            <span class="badge-subtle">Sample References</span>
+            <div class="reference-list">
+              <div><strong>MVP-2026-1048</strong><span>Pending Review</span></div>
+              <div><strong>MVP-2026-2091</strong><span>Under Verification</span></div>
+              <div><strong>MVP-2026-3347</strong><span>Approved</span></div>
+              <div><strong>MVP-2026-4475</strong><span>Rejected</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tracking-panel">
+          <div class="search-bar">
+            <label class="sr-only" for="trackingInput">Application reference number</label>
+            <input id="trackingInput" type="text" placeholder="Enter application reference number">
+            <button class="btn btn-primary" type="button" id="trackBtn">Check Status</button>
+          </div>
+          <div class="loading-state" id="trackingLoading" hidden>Checking demo application status...</div>
+          <div class="status-card" id="trackingResult">
+            <strong>Awaiting Lookup</strong>
+            <p>Your demo status result will appear here.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="faq">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">FAQ</span>
+          <h2>Common questions for the demonstration portal</h2>
+        </div>
+
+        <div class="faq-list reveal">
+          <article class="faq-item">
+            <button class="faq-question" type="button">
+              <span>How does the demo personnel confirmation step work?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>
+                The search results come from local JavaScript mock records. Selecting a result opens a modal
+                so the user can review service details before continuing.
+              </p>
+            </div>
+          </article>
+          <article class="faq-item">
+            <button class="faq-question" type="button">
+              <span>Does the application form submit to a live server?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>
+                No. This is a front-end-only prototype. The form validates on the client side and displays
+                a success state without sending any data.
+              </p>
+            </div>
+          </article>
+          <article class="faq-item">
+            <button class="faq-question" type="button">
+              <span>Are the payment figures and methods real?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>
+                No. The fee amounts and payment methods are placeholders in Nigerian Naira for UI demonstration only.
+              </p>
+            </div>
+          </article>
+          <article class="faq-item">
+            <button class="faq-question" type="button">
+              <span>How long does review take in this prototype?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>
+                The tracking section uses pre-defined sample statuses such as Pending Review, Under Verification,
+                Approved, and Rejected to simulate lifecycle updates.
+              </p>
+            </div>
+          </article>
+          <article class="faq-item">
+            <button class="faq-question" type="button">
+              <span>Can this design be connected to a backend later?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>
+                Yes. The markup and JavaScript are structured so personnel lookup, submission, payment,
+                and tracking logic can later be replaced with live API integrations.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container contact-layout">
+        <div class="section-heading left reveal">
+          <span class="eyebrow">Contact</span>
+          <h2>Presentation-ready support and contact area</h2>
+          <p>
+            This section is included for complete demo coverage and can later be connected to a real support workflow.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <form class="contact-card reveal" id="contactForm">
+            <span class="badge-subtle">Contact Form UI Only</span>
+            <div class="form-grid">
+              <div class="field">
+                <label for="contactName">Full name</label>
+                <input id="contactName" type="text" placeholder="Your name">
+              </div>
+              <div class="field">
+                <label for="contactEmail">Email address</label>
+                <input id="contactEmail" type="email" placeholder="name@example.com">
+              </div>
+              <div class="field field-full">
+                <label for="contactMessage">Message</label>
+                <textarea id="contactMessage" rows="5" placeholder="How can we assist with the demo presentation?"></textarea>
+              </div>
+            </div>
+            <button class="btn btn-primary" type="button" id="contactBtn">Send Demo Message</button>
+          </form>
+
+          <div class="contact-side reveal">
+            <div class="info-card">
+              <span class="badge-subtle">Office Information</span>
+              <p><strong>Demo Administrative Liaison Office</strong></p>
+              <p>14 Unity Command Avenue, Central District, Abuja, Nigeria</p>
+              <p>Email: demo.portal@militaryvacation-prototype.test</p>
+              <p>Phone: +234 800 100 2040</p>
+            </div>
+
+            <div class="map-card">
+              <span class="badge-subtle">Map Placeholder</span>
+              <div class="map-placeholder">
+                Replace with an embedded map or static licensed image during backend/content integration.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="#top" class="brand footer-brand">
+          <span class="brand-mark">
+            <img src="logo.svg" alt="Military Vacation Portal demo logo">
+          </span>
+          <span class="brand-copy">
+            <strong>Military Vacation Portal</strong>
+            <small>Demo / Prototype</small>
+          </span>
+        </a>
+        <p class="footer-disclaimer">
+          This website is a front-end demo prototype and not an official military platform.
+        </p>
+      </div>
+
+      <div>
+        <h3>Quick Links</h3>
+        <div class="footer-links">
+          <a href="#about">How It Works</a>
+          <a href="#search">Personnel Search</a>
+          <a href="#application">Application</a>
+          <a href="#tracking">Track Status</a>
+        </div>
+      </div>
+
+      <div>
+        <h3>Legal Placeholders</h3>
+        <div class="footer-links">
+          <a href="#top">Privacy Notice</a>
+          <a href="#top">Terms of Use</a>
+          <a href="#top">Accessibility</a>
+          <a href="#top">Data Handling</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal" id="personnelModal" aria-hidden="true" role="dialog" aria-labelledby="personnelModalTitle">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog">
+      <button class="modal-close" type="button" data-close-modal aria-label="Close modal">×</button>
+      <div id="personnelModalContent"></div>
+    </div>
+  </div>
+
+  <div class="modal" id="successModal" aria-hidden="true" role="dialog" aria-labelledby="successModalTitle">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog modal-dialog-small">
+      <button class="modal-close" type="button" data-close-modal aria-label="Close modal">×</button>
+      <div id="successModalContent"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
